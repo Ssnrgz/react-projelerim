@@ -1,5 +1,8 @@
 # React Projelerim
 
+[![CI](https://github.com/Ssnrgz/react-projelerim/actions/workflows/ci.yml/badge.svg)](https://github.com/Ssnrgz/react-projelerim/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Bu depo, React, Vite ve Tailwind CSS kullanılarak geliştirilmiş kişisel takip uygulamalarını içermektedir. Projeler, verileri tarayıcının yerel depolama alanında (LocalStorage) tutarak oturumlar arası veri kalıcılığı sağlar.
 
 ## İçindeki Projeler
@@ -87,3 +90,23 @@ Bu uygulamalar, **tamamen yerel çalışacak şekilde** tasarlanmıştır. Veril
 - **Güvenlik:** Veriler sadece cihazınıza fiziksel erişimi olan ve aynı tarayıcıyı kullanan kişiler tarafından görüntülünebilir. Kişisel verilerinizin başkaları tarafından internet üzerinden erişilmesi mümkün değildir.
 
 ---
+
+---
+
+## Geliştirme
+
+Her uygulama kendi klasöründe bağımsızdır:
+
+```bash
+cd book-tracker-app   # veya job-tracker
+npm ci
+npm run dev           # geliştirme sunucusu
+npm run lint          # oxlint
+npm run build         # üretim derlemesi (dist/)
+```
+
+Her PR'da GitHub Actions iki uygulama için de `lint` ve `build` çalıştırır.
+
+## Lisans
+
+[MIT](LICENSE)
