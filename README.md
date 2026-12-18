@@ -1,7 +1,6 @@
 # React Projelerim
 
 [![CI](https://github.com/Ssnrgz/react-projelerim/actions/workflows/ci.yml/badge.svg)](https://github.com/Ssnrgz/react-projelerim/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Bu depo, React, Vite ve Tailwind CSS kullanılarak geliştirilmiş kişisel takip uygulamalarını içermektedir. Projeler, verileri tarayıcının yerel depolama alanında (LocalStorage) tutarak oturumlar arası veri kalıcılığı sağlar.
 
@@ -106,7 +105,3 @@ npm run build         # üretim derlemesi (dist/)
 ```
 
 Her PR'da GitHub Actions iki uygulama için de `lint` ve `build` çalıştırır.
-
-## Lisans
-
-[MIT](LICENSE)
